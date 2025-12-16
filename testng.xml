@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="PetStore API Test Suite">
+    <test name="PetStore API Tests">
+        <packages>
+            <package name="com.petstore.tests"/>
+        </packages>
+    </test>
+</suite>
